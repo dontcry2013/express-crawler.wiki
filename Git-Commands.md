@@ -10,6 +10,7 @@
 ![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
 ## Git commands
+
 ```
  # Check branch
  git branch -avv
@@ -19,8 +20,6 @@
 ``` bash
 # add remote pool
 git remote add donctry(remote pool name) https://github.com/dontcry2013/express-crawler.git (remote pool url) 
-# Check remote pool
-git remote -v 
 # Pull remote package and merge
 git pull dontcry master 
 # download from remote pool
@@ -42,4 +41,10 @@ npm install #  Install packages
 npm install eslint # Install eslint to check code format
 npm run test # Check code format
 npm run go # Check code format. 'go' and 'test' in package.json, "test":"eslint index.js", "go":"node index.js"
+```
+## Git remote
+![git remote](https://github.com/dontcry2013/express-crawler/blob/master/public/img/git-remote.png?raw=true)
+```
+# Check remote pool
+git remote -v 
 ```
