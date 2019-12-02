@@ -1,5 +1,6 @@
 Welcome to the express-crawler wiki!
 # Git Instructions:
+```
 git remote add donctry(remote pool name) https://github.com/dontcry2013/express-crawler.git (remote pool url) //add remote pool<br/>
 git remote -v //Check remote pool<br/>
 git pull dontcry master //Pull remote package and merge<br/>
@@ -20,4 +21,4 @@ npm install // Install packages<br/>
 npm install eslint //Install eslint to check code format<br/>
 npm run test //Check code format<br/>
 npm run go //Check code format. 'go' and 'test' in package.json, "test":"eslint index.js", "go":"node index.js"<br/>
-
+```
