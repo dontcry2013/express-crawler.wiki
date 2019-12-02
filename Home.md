@@ -1,4 +1,3 @@
-Welcome to the express-crawler wiki!
 # Git Instructions:
 ```
 git remote add donctry(remote pool name) https://github.com/dontcry2013/express-crawler.git (remote pool url) //add remote pool<br/>
