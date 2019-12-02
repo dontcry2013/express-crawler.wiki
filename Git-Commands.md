@@ -4,6 +4,7 @@
   * Git branch
   * Git remote
   * Git pull
+  * [Git cherry-pick](#git-cherry-pick)
 * Daily Routine
 * Pull Request
 
@@ -48,3 +49,9 @@ npm run go # Check code format. 'go' and 'test' in package.json, "test":"eslint 
 # Check remote pool
 git remote -v 
 ```
+## Git cherry-pick
+```
+huino
+njnoibd
+```
+
