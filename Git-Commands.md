@@ -5,8 +5,9 @@
   * Git remote
   * Git pull
   * [Git cherry-pick](#git-cherry-pick)
+  * Pull Request
 * Daily Routine
-* Pull Request
+* Wiki MarkDown manufacture
 
 ![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
@@ -17,6 +18,7 @@
  git branch -avv
  git branch new-branch-name
 ```
+
 ## Git branch
 ``` bash
 # add remote pool
