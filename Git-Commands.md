@@ -1,4 +1,7 @@
 # Git Instructions
+
+***
+
 ## Menu
 * [Git commands](#Git-Commands)
   * Git branch
@@ -13,14 +16,14 @@
 
 ## Git commands
 
-```
+``` shell
  # Check branch
  git branch -avv
  git branch new-branch-name
 ```
 
 ## Git branch
-``` bash
+``` shell
 # add remote pool
 git remote add donctry(remote pool name) https://github.com/dontcry2013/express-crawler.git (remote pool url) 
 # Pull remote package and merge
@@ -47,13 +50,12 @@ npm run go # Check code format. 'go' and 'test' in package.json, "test":"eslint 
 ```
 ## Git remote
 ![git remote](https://github.com/dontcry2013/express-crawler/blob/master/public/img/git-remote.png?raw=true)
-```
+``` shell
 # Check remote pool
 git remote -v 
 ```
 ## Git cherry-pick
-```
+``` shell
 huino
 njnoibd
 ```
-
