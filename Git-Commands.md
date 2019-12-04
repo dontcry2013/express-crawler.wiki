@@ -50,12 +50,14 @@ npm run go # Check code format. 'go' and 'test' in package.json, "test":"eslint 
 ```
 ## Git remote
 ![git remote](https://github.com/dontcry2013/express-crawler/blob/master/public/img/git-remote.png?raw=true)
-``` shell
+```
 # Check remote pool
 git remote -v 
 ```
 ## Git cherry-pick
-``` shell
+###Background
+We cannot perform actions on GitHub UI to select commit.We can use the cherry-pick operation when we want to select a specific commit. It takes a single commit for a branch and introduces it as a new commit to your current branch. This allows us to implement commit specific commits.
+``` 
 huino
 njnoibd
 ```
