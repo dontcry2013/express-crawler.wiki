@@ -102,11 +102,8 @@ git push -u origin upstream
 # Push to the remote
 ```
 
-```
-The browser opens github and a prompt appears
-```
+The browser opens GitHub and a prompt appears
 
-```
 Click Compare & pull request. At this point, we notice that only one commit exists, and then click Create pull request to complete the commit
-```
+
 
