@@ -1,16 +1,15 @@
-# Git Instructions
+# Git Commands
 
 ***
 
 ## Menu
-* [Git commands](#Git-Commands)
+
   * Git branch
   * Git remote
   * Git pull
   * [Git cherry-pick](#git-cherry-pick)
   * Pull Request
-* Daily Routine
-* Wiki MarkDown manufacture
+
 
 ![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
