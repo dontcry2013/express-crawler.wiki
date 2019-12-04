@@ -3,23 +3,21 @@
 ***
 
 ## Menu
-
-  * Git branch
+  * [Git branch](#git-branch)
   * Git remote
   * Git pull
   * [Git cherry-pick](#git-cherry-pick)
   * Pull Request
 
-
-![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
-
-## Git commands
-
-``` shell
+## Git branch
+``` 
  # Check branch
  git branch -avv
+
+ # create a new branch
  git branch new-branch-name
 ```
+![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
 ## Git branch
 ``` shell
