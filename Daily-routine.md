@@ -7,6 +7,7 @@
 ```
 ![pull from remote](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day9%20pull%20from%20remote.PNG?raw=true)
 ![pull from remote](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day9%20pull%20from%20remote2.PNG?raw=true)
+
 3. Update Trello before off-work (Drag In Dev cards into Done, add new cards in Todo)
 4. Send pull request
 ```
@@ -15,4 +16,5 @@
 ![pull request for collaborator](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day10%20pull%20request.PNG?raw=true)
 ![](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day10%20pull%20request2.PNG?raw=true)
 ![](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day10%20pull%20request3.PNG?raw=true)
+
 5. Research
