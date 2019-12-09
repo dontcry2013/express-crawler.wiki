@@ -11,28 +11,64 @@
 
 ## Git branch
 ``` 
- # Check branch
- git branch -avv
-
  # create a new branch
  git branch new-branch-name
+
+ # Switch to new branch
+ git checkout new-branch-name
+ 
+ # connect branch to upstream
+ git branch -u upstream/master
+ 
+ # Check branch
+ git branch -avv
 ```
 ![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
-## Git branch
+## Git pull from remote master
+1. One local branch
 ``` shell
-# add remote pool
-git remote add donctry(remote pool name) https://github.com/dontcry2013/express-crawler.git (remote pool url) 
+# add remote pool 
+git remote add remote-pool-name remote-pool-url
+example: git remote add donctry https://github.com/dontcry2013/express-crawler.git  
+
+# Check the connection of branch and remote
+git branch -avv 
+
 # Pull remote package and merge
-git pull dontcry master 
+git pull upstream master
+or
 # download from remote pool
-git fetch dontcry 
-# merge remote and local
+git fetch upstream 
+# merge remote into local
 git merge 
-git pull origin master # Pull files from your own pool
-git log # Check log information
-git status #  Check status
-git branch -avv # Check branch
+
+# Check log information
+git log 
+# Check status
+git status 
+```
+
+2. Two branches
+```
+# Check the connection of branch and remote
+git branch -avv 
+
+# Switch to the branch which follow upstream
+git checkout branch-name
+
+# pull content from upstream to local branch
+git pull upstream master
+
+# Synchronize two local branches, master and dontcry
+git checkout master
+git merge dontcry
+git log
+```
+
+
+
+```
 vim index.js(file name) # Edit file 
 git add . # Push file into cache
 git commit -m 'commit by yourself' #  add commit
