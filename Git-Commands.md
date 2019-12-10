@@ -25,6 +25,7 @@
 ```
 ![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
+
 ## Git pull from remote master
 1. One local branch
 ``` shell
@@ -66,15 +67,32 @@ git merge dontcry
 git log
 ```
 
+## Pull request with specific commits
+1. For follower
+```
+# Push file into cache
+git add . 
 
+# add commit
+git commit -m 'commit by yourself' 
+
+# push to own remote
+git push origin master
+
+# Switch to the branch that follows upstream
+git checkout branch-name 
+
+# merge two branches: master and dontcry
+git merge master 
+
+# push to upstream master
+git push upstream master
+
+git log
+```
 
 ```
 vim index.js(file name) # Edit file 
-git add . # Push file into cache
-git commit -m 'commit by yourself' #  add commit
-git checkout 'branch name' #  Switch to another branch
-git merge dev # merge
-git push origin master # push to own remote
 npm -v # Check the version of the npm
 npm install #  Install packages
 npm install eslint # Install eslint to check code format
