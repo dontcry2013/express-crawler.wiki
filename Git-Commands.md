@@ -23,6 +23,9 @@
  
  # Check branch
  git branch -avv
+
+ # Delete branch
+ git branch -d branch-name
 ```
 ![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
