@@ -1,6 +1,5 @@
-# Git Commands
 
-***
+
 
 ## Menu
   * [Git branch](#git-branch)
