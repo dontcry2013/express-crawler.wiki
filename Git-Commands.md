@@ -20,15 +20,19 @@
  
  # connect branch to upstream
  git branch -u upstream/master
- 
+```
+![](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day9%20create%20branch.PNG?raw=true)
+
+```
  # Check branch
  git branch -avv
-
- # Delete branch
- git branch -d branch-name
 ```
 ![git branch](https://raw.githubusercontent.com/dontcry2013/express-crawler/master/public/img/git-branch.png)
 
+``` 
+ # Delete branch
+ git branch -d branch-name
+```
 
 
 ## Git pull from remote master
@@ -65,12 +69,17 @@ git checkout branch-name
 
 # pull content from upstream to local branch
 git pull upstream master
+```
+![pull from remote1](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day9%20pull%20from%20remote.PNG?raw=true)
 
+```
 # Synchronize two local branches, master and dontcry
 git checkout master
 git merge dontcry
 git log
 ```
+![pull from remote2](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day9%20pull%20from%20remote2.PNG?raw=true)
+
 
 ## Pull request with specific commits
 ### 1. For collaborators
@@ -80,7 +89,10 @@ git add .
 
 # add commit
 git commit -m 'commit by yourself' 
+```
+![pull request1](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day10%20pull%20request.PNG?raw=true)
 
+```
 # push to own remote
 git push origin master
 
@@ -95,6 +107,8 @@ git push upstream master
 
 git log
 ```
+![pull request2](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day10%20pull%20request2.PNG?raw=true)
+
 
 ### 2. For forkers -- Git cherry-pick
 
