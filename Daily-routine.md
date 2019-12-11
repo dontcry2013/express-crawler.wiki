@@ -1,4 +1,3 @@
-# Routine
 
 1. Update Trello in the morning (Drag Todo cards into In Dev)
 2. Pull from GitHub 
