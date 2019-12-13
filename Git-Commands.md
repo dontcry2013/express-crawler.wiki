@@ -210,11 +210,17 @@ npm list -g --depth=0
 
 # Check jest version
 jest -v
+```
+![global npm install](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day12%20install%20jest%20and%20eslint%20globally.PNG?raw=true)
 
+```
 # Test a file
 jest file-name
 example: jest selector.test.js
+```
+![test](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day12%20test%20selector.PNG?raw=true)
 
+```
 # Check code format and run test. "go": "npm run lint && npm run test". 
 npm run go 
 ```
