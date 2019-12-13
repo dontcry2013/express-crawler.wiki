@@ -193,11 +193,30 @@ git remote -v
 
 ## npm
 ```
-npm -v # Check the version of the npm
-npm install #  Install packages
-npm install eslint # Install eslint to check code format
-npm run test # Check code format
-npm run go # Check code format. 'go' and 'test' in package.json, "test":"eslint index.js", "go":"node index.js"
+# Check the version of the npm
+npm -v 
+
+# Install packages
+npm install 
+
+# Install eslint globally to check code format
+npm install eslint -g
+
+# Install jest globally for tests
+npm install jest -g
+
+# Check global version
+npm list -g --depth=0
+
+# Check jest version
+jest -v
+
+# Test a file
+jest file-name
+example: jest selector.test.js
+
+# Check code format and run test. "go": "npm run lint && npm run test". 
+npm run go 
 ```
 
 ## Others
