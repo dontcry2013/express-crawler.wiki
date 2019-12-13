@@ -33,5 +33,15 @@ The main content of this project is to design and develop a crawler system, whic
 # Project proposal
 ## Project aim
 
+## Project procedures
+* Crawl data from web pages
+* Store data into database
+* Present information through webpages
+
+## Main outcomes
+* Codes to crawl data from web pages
+* Database to store and process data
+* Webpages to present information
+* Document the flow of development, including timeline and git commands, workflow guideline, different role has different procedure, collaborator and forker
 
 
