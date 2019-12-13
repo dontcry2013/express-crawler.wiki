@@ -221,6 +221,9 @@ npm run go
 
 ## Others
 ```
+# Debug file
+node file-name
+
 # Edit file
-vim index.js(file name)  
+vim file-name 
 ```
