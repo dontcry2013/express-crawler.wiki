@@ -1,12 +1,13 @@
 ##  Table of contents
 * [Overview](#overview)	
 * [Project proposal](#Project-proposal)	
-  * Project aim	
-  * Scope and constraints
-  * Project processes
-  * Timeline
-  * Main outcomes
-  * Project executable plan
+  * [Project aim](#Project-aim)	
+  * [Usage scenarios](#Usage-senario)
+  * [Scope and constraints](#Scope-and-constraints)
+  * [Project procedures](#Project-procedures)
+  * [Timeline](#Timeline)
+  * [Main outcomes](#Main-outcomes)
+  * [Project executable plan](#Project-executable-plan)
   * Project and artifact management
   * Budget
   	
@@ -32,16 +33,95 @@ The main content of this project is to design and develop a crawler system, whic
 
 # Project proposal
 ## Project aim
+Evidence supports that the admission requirements for chinese highschool graduates to enter universities in Australia are lower than ones of most remarkable univerities known as '985' or '211' in China. Therefore, undergraduates of these remarkable univerities in China enjoy better academic quality. Australia Education Management Group (AEMG) is an organisation that sends undergraduates abroad to continue study for bachelor degree. To convince Australian university admissions office of the quality of undergraduates provided by AEMG, data evidence needs to be collected, processed and presented, which is the aim of the project.
+
+## Usage scenarios
+* For admission officer to confirm the academic levels of students
+* For high school students to estimate admission scores of their respective province
+
+## Scope and constraints
+ 1. Project scope (crawling scope)
+crawl the provicial college entrance examination scores of each year from the web pages of the Ministry of Education, filter out the blank rows in online tables, and store the data into database.
+</br>
+Official website: http://www.eol.cn/e_html/gk/fsx/index.shtml
+</br>
+Database: http://mel.cloudcampus.com.au/phpmyadmin/
+
+2. Constraints: Could crawl and store data successfully in the next few years
 
 ## Project procedures
 * Crawl data from web pages
+* Filt and combine data
 * Store data into database
 * Present information through webpages
+
+## Timeline
+
 
 ## Main outcomes
 * Codes to crawl data from web pages
 * Database to store and process data
+* Codes for test
 * Webpages to present information
-* Document the flow of development, including timeline and git commands, workflow guideline, different role has different procedure, collaborator and forker
+* Document the flow of development, including timeline, git commands, workflow guideline, different procedures for  different roles collaborators and forkers, ReadMe, project plan
+
+## Project executable plan
+1. Research and Preparation - by the end of week 1
+Assignees: all team members
+
+The following features should be took into consideration:
+* Set up develop environment and tools, including VSCode, Node.js, Git
+* Set up Trello and GitHub
+* Research about es5, js, JQuery, cheerio, MySQL
+* Collect websites for data
+
+Deliverable: 
+* Software, environment and tools are installed
+* Team members are equiped with basic knowledge and skills of the development of the project
+
+2. Formulate daily routine and timeline - by the end of week 1
+Assignees: Yawen Zheng
+
+The following features should be took into consideration:
+* Daily routine is organised as a page of Wiki with git commands and screenshots
+* Timeline is executable with milestones
+
+3. Create database and tables - by the end of week 2
+Assignees: All teammates
+
+This includes:
+* Analysis of database structure
+* Dom analysis
+* List steps, functions, input and output of each function to achieve data insert
+
+Deliverable: The database contains three tables for provices, admission levels and overall data separately
+
+4. Insert combined and simplified data into table - by the end of week 3
+Assignees: Chenchen Tan; Xinghao Li
+
+This includes:
+* Crawl data from webpages
+* Combine data 
+* Remove invalid data
+* Insert
+* Exception handling
+
+Deliverable: The data stored in database will be presented for further development
 
 
+4. Write test cases, test codes for each function and conducting tests - by the end of week 4
+Assignees: All teammates
+
+This includes:
+* Tests for selevtors
+* Tests for utility
+* Tests for database
+    
+Deliverable: The robustness of the code would be improved through test with various inputs
+
+5. 
+
+
+## Project and artifact management
+
+## Budget
