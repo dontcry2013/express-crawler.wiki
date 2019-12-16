@@ -1,11 +1,9 @@
-## Why we use wiki
+## Why use wiki
 
 General web page modification, on the one hand, the need to upload and modify the rights of the web page, there is no way to open to the public use. On the other hand, web page modification may involve many technical problems, such as HTML syntax, CSS syntax, and so on, but it is difficult for ordinary people to use. Wikis use simpler text formats to reduce learning time and barriers, allowing editors to focus more on the editing itself. In general, we use wikis for knowledge collection and management, so that the average person can access the situation more quickly by using files on wikis.
 
-## Grammar
-Wiki supports a variety of grammars, with Markdown used by default
 
-## Examples
+## Header
 
 Grammar：  
 `# Header1`
@@ -14,8 +12,6 @@ Effect:
 # Header1
 
 
----
-
 Grammar：  
 `## Header2`
 
@@ -23,17 +19,15 @@ Effect:
 ## Header2
 
 
----
-
 Grammar：  
 `### Header3`
 
 Effect:  
 ### Header3
 
+<br/>
 
----
-### Hyperlinks
+## Hyperlinks
 
 Grammar：  
 `[Google](http://www.google.com)`
@@ -44,9 +38,9 @@ Grammar：
 Effect：  
 [Google](http://www.google.com)
 
+<br/>
 
----
-### Picture
+## Picture
 
 Grammar：  
 `![github logo](https://github.com/dontcry2013/express-crawler/blob/master/public/img/20191216_000513395_iOS.png?raw=true)`
@@ -56,14 +50,16 @@ Grammar：
 Effect：  
 ![github logo](https://github.com/dontcry2013/express-crawler/blob/master/public/img/20191216_000513395_iOS.png?raw=true)
 
----
+<br/>
+
+## Font
 
 Grammar：  
 `**Bold**`
 
 Effect：  
 **Bold**
-
+<br/>
 
 ---
 
@@ -72,7 +68,7 @@ Grammar：
 
 Effect：  
 _Italics_
-
+<br/>
 
 ---
 
@@ -84,8 +80,9 @@ Grammar：
 Effect：  
 `Shadow`
 
+<br/>
 
----
+## Order
 
 Grammar：  
 ```
@@ -110,6 +107,7 @@ Effect：
 1. First  
 2. Second
 
+<br/>
 
 ---
 
@@ -119,9 +117,9 @@ Grammar：
 Effect：  
 > Introduction
 
+<br/>
 
----
-### The divider
+## Divider
 
 Grammar：  
 `***`
@@ -129,7 +127,6 @@ Grammar：
 Effect：  
 ***
 
-
----
+<br/>
 
 If you want to know more about wiki， please click [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
