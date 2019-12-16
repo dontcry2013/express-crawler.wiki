@@ -10,9 +10,7 @@
 * [Project and artifact management](#Project-and-artifact-management)
   
   	
-* [Overview](#overview)	
-# Overview
-The main content of this project is to design and develop a crawler system, which crawling the provincial college entrance examination score from the official website of the Ministry of Education of China by Node.js. Also, establish a database for crawled and filtered information.</br>
+
 
 ## Project aim
 Evidence supports that the admission requirements for chinese highschool graduates to enter universities in Australia are lower than ones of most remarkable univerities known as '985' or '211' in China. Therefore, undergraduates of these remarkable univerities in China enjoy better academic quality. Australia Education Management Group (AEMG) is an organisation that sends undergraduates abroad to continue study for bachelor degree. To convince Australian university admissions office of the quality of undergraduates provided by AEMG, data evidence needs to be collected, processed and presented, which is the aim of the project.
@@ -24,10 +22,11 @@ Evidence supports that the admission requirements for chinese highschool graduat
 ## Scope and constraints
  1. Project scope (crawling scope)
 crawl the provicial college entrance examination scores of each year from the web pages of the Ministry of Education, filter out the blank rows in online tables, and store the data into database.
-</br>
+<br/>
 Official website: http://www.eol.cn/e_html/gk/fsx/index.shtml
-</br>
+<br/>
 Database: http://mel.cloudcampus.com.au/phpmyadmin/
+<br/>
 
 2. Constraints: Could crawl and store data successfully in the next few years
 
@@ -60,6 +59,8 @@ The following features should be took into consideration:
 Deliverable: 
 * Software, environment and tools are installed
 * Team members are equiped with basic knowledge and skills of the development of the project
+
+<br/>
 
 2. Formulate daily routine and timeline - by the end of week 1
 Assignees: Yawen Zheng
