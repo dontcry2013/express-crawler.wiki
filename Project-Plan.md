@@ -109,7 +109,7 @@ This includes:
 Deliverable: The data stored in database will be presented for further development
 
 
-4. Write test cases, test codes for each function and conducting tests - by the end of week 4
+5. Write test cases, test codes for each function and conducting tests - by the end of week 4
 Assignees: All teammates
 
 This includes:
@@ -117,11 +117,31 @@ This includes:
 * Tests for utility
 * Tests for database
     
-Deliverable: The robustness of the code would be improved through test with various inputs
+Deliverable: The leaks of the code would be revealed by testing with various inputs
 
-5. 
+6. Complete program according to errors in tests
+Assignees: Chenchen Tan; Xinghao Li
+
+This includes:
+* Input types
+* Out of bounds
+    
+Deliverable: The robustness of the code would be improved after completing from errors in tests 
 
 
 ## Project and artifact management
+The following will be performed to help manage the project:
+* Documented daily routine to remain teammates of daily tasks
+* Timeline and executable plan are formulated and followed
+* Organiesd and documented Git commands in Wiki for effecient usage
+* Utilizing Trello to allocate tasks to each teammate and oversee project progress
+* Daily meeting with supervisor to report problems and receive feedbacks
+* Daily meeting with teammates to follow progress
+* Weekly meeting with team members on Wednesday 1 PM
+  * review -- what was done during the previous week
+  * planning -- what will be done in the next week
+  * Discussion -- discuss any current thoughts/problems/ideas
+* Demo of outcomes
+* Utilizing GitHub to collect documents and source code
 
 ## Budget
