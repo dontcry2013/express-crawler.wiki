@@ -1,35 +1,19 @@
 ##  Table of contents
-* [Overview](#overview)	
-* [Project proposal](#Project-proposal)	
-  * [Project aim](#Project-aim)	
-  * [Usage scenarios](#Usage-senario)
-  * [Scope and constraints](#Scope-and-constraints)
-  * [Project procedures](#Project-procedures)
-  * [Timeline](#Timeline)
-  * [Main outcomes](#Main-outcomes)
-  * [Project executable plan](#Project-executable-plan)
-  * [Project and artifact management](#Project-and-artifact-management)
+
+* [Project aim](#Project-aim)	
+* [Usage scenarios](#Usage-senario)
+* [Scope and constraints](#Scope-and-constraints)
+* [Project procedures](#Project-procedures)
+* [Timeline](#Timeline)
+* [Main outcomes](#Main-outcomes)
+* [Project executable plan](#Project-executable-plan)
+* [Project and artifact management](#Project-and-artifact-management)
   
   	
-* Requirements specification	
-
-三、	软件概要设计说明	5
-1.	编写目的	5
-2.	背景	5
-3.	关键技术与算法	6
-四、	数据库概念说明	6
-1.	概述	6
-2.	数据定义	7
-3.	表结构（图）	8
-七、	软件测试计划及报告	10
-十、	安装部署手册	10
-十一、	源代码交付说明
-
-
+* [Overview](#overview)	
 # Overview
 The main content of this project is to design and develop a crawler system, which crawling the provincial college entrance examination score from the official website of the Ministry of Education of China by Node.js. Also, establish a database for crawled and filtered information.</br>
 
-# Project proposal
 ## Project aim
 Evidence supports that the admission requirements for chinese highschool graduates to enter universities in Australia are lower than ones of most remarkable univerities known as '985' or '211' in China. Therefore, undergraduates of these remarkable univerities in China enjoy better academic quality. Australia Education Management Group (AEMG) is an organisation that sends undergraduates abroad to continue study for bachelor degree. To convince Australian university admissions office of the quality of undergraduates provided by AEMG, data evidence needs to be collected, processed and presented, which is the aim of the project.
 
@@ -146,4 +130,4 @@ The following approaches will be taken to capturing the knowledge, source codes 
 * Trello:
 * GitHub:
 
-# Requirements specification
+
