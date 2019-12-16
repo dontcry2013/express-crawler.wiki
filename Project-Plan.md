@@ -8,8 +8,8 @@
   * [Timeline](#Timeline)
   * [Main outcomes](#Main-outcomes)
   * [Project executable plan](#Project-executable-plan)
-  * Project and artifact management
-  * Budget
+  * [Project and artifact management](#Project-and-artifact-management)
+  
   	
 二、	需求规格说明书	3
 1.	引言	3
@@ -142,6 +142,10 @@ The following will be performed to help manage the project:
   * planning -- what will be done in the next week
   * Discussion -- discuss any current thoughts/problems/ideas
 * Demo of outcomes
-* Utilizing GitHub to collect documents and source code
+* Utilizing GitHub to collect summary documents, source codes and deliverables
 
-## Budget
+The following approaches will be taken to capturing the knowledge, source codes and deliverables created throughout this project:
+* Trello:
+* GitHub:
+
+
