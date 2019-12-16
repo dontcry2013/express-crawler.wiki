@@ -23,8 +23,9 @@ Evidence supports that the admission requirements for chinese highschool graduat
  1. Project scope (crawling scope)
 crawl the provicial college entrance examination scores of each year from the web pages of the Ministry of Education, filter out the blank rows in online tables, and store the data into database.
 <br/>
+
 Official website: http://www.eol.cn/e_html/gk/fsx/index.shtml
-<br/>
+
 Database: http://mel.cloudcampus.com.au/phpmyadmin/
 <br/>
 
@@ -69,6 +70,8 @@ The following features should be took into consideration:
 * Daily routine is organised as a page of Wiki with git commands and screenshots
 * Timeline is executable with milestones
 
+<br/>
+
 3. Create database and tables - by the end of week 2
 Assignees: All teammates
 
@@ -78,6 +81,8 @@ This includes:
 * List steps, functions, input and output of each function to achieve data insert
 
 Deliverable: The database contains three tables for provices, admission levels and overall data separately
+
+<br/>
 
 4. Insert combined and simplified data into table - by the end of week 3
 Assignees: Chenchen Tan; Xinghao Li
@@ -91,6 +96,7 @@ This includes:
 
 Deliverable: The data stored in database will be presented for further development
 
+<br/>
 
 5. Write test cases, test codes for each function and conducting tests - by the end of week 4
 Assignees: All teammates
@@ -101,6 +107,8 @@ This includes:
 * Tests for database
     
 Deliverable: The leaks of the code would be revealed by testing with various inputs
+
+<br/>
 
 6. Complete program according to errors in tests
 Assignees: Chenchen Tan; Xinghao Li
