@@ -113,10 +113,10 @@ Effect：
 
 ---
 
-語法：  
+Grammar：  
 `> Introduction`
 
-效果：  
+Effect：  
 > Introduction
 
 
