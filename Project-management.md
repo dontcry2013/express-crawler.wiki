@@ -1,9 +1,12 @@
 ## Table of contents
 * [Overview](#overview)	
-* [Requirements specification](#Requirements-specification)	
+* [Requirements specification](#Requirements-specification)
+  * Business requirement
+  * User requirments	
+  * Operating environment
 * Program development instructions
-  * Development environment and tools
-  * Key technologies and algorithms
+  * Development tools and technologies 
+  * Key algorithms
 * Database design
   * Table structure description
 * Function test plan and report
