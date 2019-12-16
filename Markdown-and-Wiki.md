@@ -131,3 +131,5 @@ Effect：
 
 
 ---
+
+If you want to know more about wiki， please click [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
