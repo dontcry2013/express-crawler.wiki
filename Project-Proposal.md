@@ -11,10 +11,8 @@
   * [Project and artifact management](#Project-and-artifact-management)
   
   	
-二、	需求规格说明书	3
-1.	引言	3
-2.	需求概述	3
-3.	功能需求	4
+* Requirements specification	
+
 三、	软件概要设计说明	5
 1.	编写目的	5
 2.	背景	5
@@ -148,4 +146,4 @@ The following approaches will be taken to capturing the knowledge, source codes 
 * Trello:
 * GitHub:
 
-
+# Requirements specification
