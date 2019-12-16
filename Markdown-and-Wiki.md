@@ -1,4 +1,4 @@
-## Why use wiki
+## Why we use wiki
 
 General web page modification, on the one hand, the need to upload and modify the rights of the web page, there is no way to open to the public use. On the other hand, web page modification may involve many technical problems, such as HTML syntax, CSS syntax, and so on, but it is difficult for ordinary people to use. Wikis use simpler text formats to reduce learning time and barriers, allowing editors to focus more on the editing itself. In general, we use wikis for knowledge collection and management, so that the average person can access the situation more quickly by using files on wikis.
 
