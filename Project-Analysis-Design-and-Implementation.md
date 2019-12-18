@@ -2,7 +2,7 @@
 * [Overview](#overview)	
 * [Requirements specification](#Requirements-specification)
   * Functional requirements
-  * User requirments	(用例图）
+  * Non-functional requirments	(用例图）
   * Operating environment
 * Program development instructions
   * Development tools and technologies 
@@ -17,17 +17,18 @@
 
 
 ## Overview
-The main content of this project is to design and develop a crawler system, which crawling the provincial college entrance examination score from the official website of the Ministry of Education of China by Node.js, crawling . Also, establish a database for crawled and filtered information.
+The project aims to convince Admission offices of foreign universities that the academic quality of students recommended by AEMG is better than ones recruited by themselves. The main content of the project is to design and develop a system which crawling the provincial first-class and second-class college admission levels from the official website of the Ministry of Education of China by Node.js, crawling provincial college entrance examination scores and corresponding rankings in the province. Also, establish a database for crawled and filtered information.
 
 <br/>
 
 ## Requirements specification
 ### 1. Functional requirements
-* Admission offices of foreign universities would be convinced that the academic quality of students recommended by AEMG is better than ones recruited by themselves.
-* Crawl online data for provincial first-class and second-class undergraduate scores each year
-* Crawl online data for 
-* Output charts comparing the academic quality of students recommended by AEMG with ones recruited by Admission offices of foreign universities by comparing the admission level of domestic universities
-With years growing, Admission offices of foreign universities are presented 
+* Crawl online data for provincial first-class and second-class college admission levels each year, which are the average scores of students recruited by Admission offices of foreign universities
+* Crawl online data for provincial college entrance examination scores and corresponding rankings in the province
+* Functions for filtering invalid and vacant data
+* Database to store processed data
+* Select students' college entrance examination scores from database developed by other group
+* Output charts comparing the academic quality of students recommended by AEMG with ones recruited by Admission offices of foreign universities by comparing students' college entrance examination scores and corresponding rankings with first-class and second-class college admission levels and rankings 
 
 ### 3. Operating environment
 * Visual Studio Code
