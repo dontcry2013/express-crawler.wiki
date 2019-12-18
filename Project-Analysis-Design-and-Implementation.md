@@ -12,7 +12,7 @@
   * [Logical structure design](#Logical-structure-design)
   * [Physical structure design](#Physical-structure-design)
 * [Function test plan and report](#Function-test-plan-and-report)
-
+* [Installation and deployment manual](#Installation-and-deployment-manual)
 
 
 ## Overview
@@ -64,3 +64,11 @@ Primary key: admission level ID
 * Province mode(province ID, province name, province chinese name)
 primary key: province ID
 * Score level mode(score level ID, )
+
+
+
+
+
+
+## Installation and deployment manual
+
