@@ -71,4 +71,38 @@ primary key: province ID
 
 
 ## Installation and deployment manual
+### 1. Installation
+* VSCode
+* Node.js
+* Git (Version management tool with npm)
+* Clone the repo
+```
+git clone https://github.com/dontcry2013/express-crawler.git
+```
+* Install 'code spell check' in VSCode
+* Install npm packages
+```
+# Install npm packages
+npm install
 
+# Install jest globally for test
+npm install jest -g
+
+# Install eslint globally for code standard
+npm install eslint -g
+```
+
+### 2. Prerequisites
+```
+# Check npm version
+npm -v
+
+# Check jest version
+jest -v
+
+# Check eslint version
+eslint -v
+
+# Check global version
+npm list -g --depth=0
+```
