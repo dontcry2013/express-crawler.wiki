@@ -10,10 +10,9 @@
 * [Database design](#Database-design)
   * [Conceptual structure design](#Conceptual-structire-design)
   * [Logical structure design](#Logical-structure-design)
-  * Physical structure design
-* Function test plan and report
-* Installation and deployment manual
-* Source code delivery instructions
+  * [Physical structure design](#Physical-structure-design)
+* [Function test plan and report](#Function-test-plan-and-report)
+
 
 
 ## Overview
