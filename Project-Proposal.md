@@ -97,7 +97,7 @@ Deliverable: The database contains three tables for provices, admission levels a
 Assignees: Chenchen Tan; Xinghao Li
 
 This includes:
-* Crawl data from webpages
+* Crawl first-class and second-class college admission levels from webpages
 * Combine data 
 * Remove invalid data
 * Insert
@@ -117,7 +117,7 @@ This includes:
 Deliverable: The leaks of the code would be revealed by testing with various inputs
 
 
-### 6. Complete program according to errors in tests
+### 6. Improved program according to errors in tests - - by the end of week 5
 Assignees: Chenchen Tan; Xinghao Li
 
 This includes:
@@ -125,6 +125,28 @@ This includes:
 * Out of bounds
     
 Deliverable: The robustness of the code would be improved after completing from errors in tests 
+
+
+### 7. Insert combined and simplified data into table - by the end of week 6
+Assignees: Chenchen Tan; Xinghao Li
+
+This includes:
+* Crawl provincial college entrance exam scores and corresponding ranking in the province from webpages 
+* Remove invalid data
+* Insert
+* Exception handling
+
+Deliverable: The data stored in database will be presented for further development 
+
+### 8. Write test cases, test codes for each function and conducting tests - by the end of week 6
+Assignees: All teammates
+
+This includes:
+* Tests for selevtors
+* Tests for utility
+* Tests for database
+    
+Deliverable: The leaks of the code would be revealed by testing with various inputs
 
 <br/>
 
