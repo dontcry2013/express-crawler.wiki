@@ -1,13 +1,13 @@
 ## Table of contents
 * [Overview](#overview)	
 * [Requirements specification](#Requirements-specification)
-  * [Functional requirements](# Functional-requirements)
+  * [Functional requirements](#Functional-requirements)
   * [Non-functional requirments](#Non-functional-requirments)
   * [Operating environment](#Operating-environment)
 * [Program development instructions](#Program-development-instructions)
-  * Development tools and technologies 
-  * Key algorithms功能模块
-* Database design
+  * [Development tools and technologies](#Development-tools-and-technologies) 
+  * [Key functional modules](#Key-functional-modules)
+* [Database design](#Database-design)
   * ER chart
   * Logical structure design
   * Physical structure design
@@ -42,7 +42,7 @@ Data security, validity, integrity, real-time
 
 ## Program development instructions
 ### 1. Development tools and technologies
-* JavaScript
+* CI/CD: CI, Continuous Integration, CD, Continuous delivery. In short, it lays out some practices to follow in order for the code you write to more quickly and safely get to your users and ultimately generate value. The CI part of CICD can be summarized with: you want all parts of what goes into making your application go to the same place and run through the same processes with results published to an easy to access place. CD: code gets automatically deployed to wherever you or your users can get to it.
 * Node.js v12.13.0
 * JQuery
 * Cheerio
@@ -50,3 +50,9 @@ Data security, validity, integrity, real-time
 * eslint 6.7.2
 * jest 24.9.0
 * Git v2.24.0.2
+
+### 2. Key functional modules
+
+<br/>
+
+## Database design
