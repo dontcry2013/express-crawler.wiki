@@ -1,7 +1,5 @@
 
-
-
-## Menu
+## Table of contents
   * [Git branch](#git-branch)
   * [Git pull from remote master](#Git-pull-from-remote-master)
   * [Pull request with specific commits](#Pull-request-with-specific-commits)
