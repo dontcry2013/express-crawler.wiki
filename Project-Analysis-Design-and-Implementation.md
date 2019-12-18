@@ -8,8 +8,8 @@
   * [Development tools and technologies](#Development-tools-and-technologies) 
   * [Key functional modules](#Key-functional-modules)
 * [Database design](#Database-design)
-  * ER chart
-  * Logical structure design
+  * [Conceptual structure design](#Conceptual-structire-design)
+  * [Logical structure design](#Logical-structure-design)
   * Physical structure design
 * Function test plan and report
 * Installation and deployment manual
@@ -56,3 +56,12 @@ Data security, validity, integrity, real-time
 <br/>
 
 ## Database design
+### 1. Conceptual structure design
+
+### 2. Logical structure design
+According to the E-R diagram, the following relationship modes can be converted:
+* Admission level mode(admission level ID, admission level name)
+Primary key: admission level ID
+* Province mode(province ID, province name, province chinese name)
+primary key: province ID
+* Score level mode(score level ID, )
