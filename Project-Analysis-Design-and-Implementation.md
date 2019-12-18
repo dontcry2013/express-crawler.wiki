@@ -1,10 +1,10 @@
 ## Table of contents
 * [Overview](#overview)	
 * [Requirements specification](#Requirements-specification)
-  * Functional requirements
-  * Non-functional requirments	(用例图）
-  * Operating environment
-* Program development instructions
+  * [Functional requirements](# Functional-requirements)
+  * [Non-functional requirments](#Non-functional-requirments)
+  * [Operating environment](#Operating-environment)
+* [Program development instructions](#Program-development-instructions)
   * Development tools and technologies 
   * Key algorithms功能模块
 * Database design
@@ -30,11 +30,23 @@ The project aims to convince Admission offices of foreign universities that the 
 * Select students' college entrance examination scores from database developed by other group
 * Output charts comparing the academic quality of students recommended by AEMG with ones recruited by Admission offices of foreign universities by comparing students' college entrance examination scores and corresponding rankings with first-class and second-class college admission levels and rankings 
 
+### 2. Non-functional requirments
+Data security, validity, integrity, real-time
+
 ### 3. Operating environment
 * Visual Studio Code
-* Node.js v12.13.0
-* jest 24.9.0
-* eslint 6.7.2
-* npm 6.12.0
-* Git v2.24.0.2
 * phpMyAdmin
+* Node.js v12.13.0
+
+<br/>
+
+## Program development instructions
+### 1. Development tools and technologies
+* JavaScript
+* Node.js v12.13.0
+* JQuery
+* Cheerio
+* npm 6.12.0
+* eslint 6.7.2
+* jest 24.9.0
+* Git v2.24.0.2
