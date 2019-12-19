@@ -69,7 +69,9 @@ primary key: score level ID
 primary key: ID    foreign key: provience ID, level ID
 
 ### 3. Physical structure design
-
+The database for this project contains four tables, which are admission level, province, score level and ncee fraction lines.
+* Admission level 
+This table includes data about
 <br/>
 
 ## Function test plan and report
