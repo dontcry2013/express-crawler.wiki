@@ -61,13 +61,22 @@ Data security, validity, integrity, real-time
 According to the E-R diagram, the following relationship modes can be converted:
 * Admission level mode(admission level ID, admission level name)
 Primary key: admission level ID
-* Province mode(province ID, province name, province chinese name)
+* Province mode(province ID, province name, province Chinese name)
 primary key: province ID
-* Score level mode(score level ID, )
+* Score level mode(score level ID, year, province name, art_science_division, score_level, number_of_student, ranking)
+primary key: score level ID
+* ncee fraction lines mode(ID, province ID, year, score, art_science_division, level ID)
+primary key: ID    foreign key: provience ID, level ID
+
+### 3. Physical structure design
+
+<br/>
+
+## Function test plan and report
 
 
 
-
+<br/>
 
 
 ## Installation and deployment manual
