@@ -59,7 +59,7 @@ Data security, validity, integrity, real-time
 
 ### 2. Logical structure design
 According to the E-R diagram, the following relationship modes can be converted:
-* Admission level mode(admission level ID, admission level name)
+* Admission level mode(admission level ID, admission level name)<br/>
 Primary key: admission level ID
 * Province mode(province ID, province name, province Chinese name)
 primary key: province ID
@@ -71,7 +71,24 @@ primary key: ID    foreign key: provience ID, level ID
 ### 3. Physical structure design
 The database for this project contains four tables, which are admission level, province, score level and ncee fraction lines.
 * Admission level 
-This table includes data about
+This table includes data about provicial admission levels of each years and the corresponding ID.
+
+
+
+* Province
+Data of province name and corresponding ID are included.
+
+* Score level
+Each record in this table reveals a score and its ranking in the provience in a specfic year.
+
+
+* ncee fraction lines
+This table records provicial first-calss and second-class college admission level of the recent 6 years.
+
+ 
+
+
+
 <br/>
 
 ## Function test plan and report
