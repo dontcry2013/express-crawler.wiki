@@ -12,6 +12,9 @@
   * [Logical structure design](#Logical-structure-design)
   * [Physical structure design](#Physical-structure-design)
 * [Function test plan and report](#Function-test-plan-and-report)
+  * [Test strategy](#Test-strategy)
+  * [Test cases](#Test-cases)
+  * [Test report](#Test-report)
 * [Installation and deployment manual](#Installation-and-deployment-manual)
 
 
