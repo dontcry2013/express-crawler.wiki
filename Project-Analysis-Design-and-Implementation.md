@@ -52,45 +52,44 @@ Data security, validity, integrity, real-time
 * Git v2.24.0.2
 
 ### 2. Key functional modules
+According to the above functional analysis, the functional modules of this system can be divided into several small modules. The back-end functional structure is shown in the figure.
+![function module](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day14%20functional%20modules.PNG?raw=true)
 
 <br/>
 
 ## Database design
 ### 1. Conceptual structure design
 The following shows the ER chart of the database:
-
+![ER](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day14%20ER.PNG?raw=true)
 
 ### 2. Logical structure design
 According to the E-R diagram, the following relationship modes can be converted:
 * Admission level mode(admission level ID, admission level name)<br/>
 Primary key: admission level ID
-* Province mode(province ID, province name, province Chinese name)
+* Province mode(province ID, province name, province Chinese name)<br/>
 primary key: province ID
-* Score level mode(score level ID, year, province name, art_science_division, score_level, number_of_student, ranking)
+* Score level mode(score level ID, year, province name, art_science_division, score_level, number_of_student, ranking)<br/>
 primary key: score level ID
-* ncee fraction lines mode(ID, province ID, year, score, art_science_division, level ID)
+* ncee fraction lines mode(ID, province ID, year, score, art_science_division, level ID)<br/>
 primary key: ID    foreign key: provience ID, level ID
 
 ### 3. Physical structure design
 The database for this project contains four tables, which are admission level, province, score level and ncee fraction lines.
-* Admission level 
-This table includes data about provicial admission levels of each years and the corresponding ID.
+* **Admission level** <br/>
+This table includes data about provicial admission levels of each years and the corresponding ID. <br/>
+![](https://github.com/dontcry2013/express-crawler/blob/master/public/img/dataPhy1.PNG?raw=true)
 
+* **Province**<br/>
+Data of province name and corresponding ID are included. 
+![](https://github.com/dontcry2013/express-crawler/blob/master/public/img/dataphy2.PNG?raw=true)
 
+* **Score level**<br/>
+Each record in this table reveals a score and its ranking in the provience in a specfic year. <br/>
+![](https://github.com/dontcry2013/express-crawler/blob/master/public/img/dataphy3.PNG?raw=true)
 
-* Province
-Data of province name and corresponding ID are included.
-
-* Score level
-Each record in this table reveals a score and its ranking in the provience in a specfic year.
-
-
-* ncee fraction lines
-This table records provicial first-calss and second-class college admission level of the recent 6 years.
-
- 
-
-
+* **ncee fraction lines**<br/>
+This table records provicial first-calss and second-class college admission level of the recent 6 years. 
+![](https://github.com/dontcry2013/express-crawler/blob/master/public/img/dataphy4.PNG?raw=true)
 
 <br/>
 
@@ -99,9 +98,24 @@ This table records provicial first-calss and second-class college admission leve
 The testing technology used in this system is black box testing (functional testing), and the design method of test cases is the equivalent class division method.
 
 ### 2. Test cases
+* **Selector test cases are shown in the following table.**
+![testcase1](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day15%20testcase1.PNG?raw=true)
 
+* **Utility test cases are shown in the following table.**
+![testcase2](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day15%20testcase2.PNG?raw=true)
+
+* **Database test cases are shown in the following table.**
+![testcase3](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day15%20testcase3.PNG?raw=true)
 
 ### 3. Test report
+* **Selector test results are shown in the following table.**
+![testResult1](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day16%20testresult1.PNG?raw=true)
+
+* **Selector test results are shown in the following table.**
+![testResult2](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day16%20testresult2.PNG?raw=true)
+
+* **Selector test results are shown in the following table.**
+![testResult3](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day16%20testresult3.PNG?raw=true)
 
 <br/>
 
