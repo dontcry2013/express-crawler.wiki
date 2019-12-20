@@ -9,32 +9,27 @@
 * [Project executable plan](#Project-executable-plan)
 * [Project and artifact management](#Project-and-artifact-management)
   
-  	
-
+<br/>  	
 
 ## Project aim
 Evidence supports that the admission requirements for chinese highschool graduates to enter universities in Australia are lower than ones of most remarkable univerities known as '985' or '211' in China. Therefore, undergraduates of these remarkable univerities in China enjoy better academic quality. Australia Education Management Group (AEMG) is an organisation that sends undergraduates abroad to continue study for bachelor degree. To convince Australian university admissions office of the quality of undergraduates provided by AEMG, data evidence needs to be collected, processed and presented, which is the aim of the project.
-
-<br/>
 
 ## Usage scenarios
 * For admission officer to confirm the academic levels of students
 * For high school students to estimate admission scores of their respective province
 
-<br/>
-
 ## Scope and constraints
 ###  1. Project scope (crawling scope)
-crawl the provicial college entrance examination scores of each year from the web pages of the Ministry of Education, filter out the blank rows in online tables, and store the data into database.
-<br/>
+crawl the provicial first-class college admission levels of each year from the web pages of the Ministry of Education, crawl the college entance exma scores and corresponding rankings, filter out the blank rows in online tables, and store the data into database.
 
 Official website: http://www.eol.cn/e_html/gk/fsx/index.shtml
 
+Scores and corresponding rankings: http://kaoshi.edu.sina.com.cn/college/scorelist?tab=file&majorid=&wl=&local=19&provid=3&batch=11&syear=2017
+
 Database: http://mel.cloudcampus.com.au/phpmyadmin/
-<br/>
 
 ### 2. Constraints
-Could crawl and store data successfully in the next few years
+The project should have the capability of crawling and storing data successfully in the next few years.
 
 <br/>
 
@@ -44,11 +39,10 @@ Could crawl and store data successfully in the next few years
 * Store data into database
 * Present information through webpages
 
-<br/>
 
 ## Timeline
-
-<br/>
+The following chart shows weekly milestones and tasks to achieve them.
+![timeline](https://github.com/dontcry2013/express-crawler/blob/master/public/img/day15%20timeline.png?raw=true)
 
 ## Main outcomes
 * Codes to crawl data from web pages
