@@ -42,6 +42,7 @@ Data security, validity, integrity, real-time
 ## Program development instructions
 ### 1. Development tools and technologies
 * CI/CD: CI, Continuous Integration, CD, Continuous delivery. In short, it lays out some practices to follow in order for the code you write to more quickly and safely get to your users and ultimately generate value. The CI part of CICD can be summarized with: you want all parts of what goes into making your application go to the same place and run through the same processes with results published to an easy to access place. CD: code gets automatically deployed to wherever you or your users can get to it.
+* TDD: Test driven development
 * Node.js v12.13.0
 * JQuery
 * Cheerio
@@ -56,6 +57,8 @@ Data security, validity, integrity, real-time
 
 ## Database design
 ### 1. Conceptual structure design
+The following shows the ER chart of the database:
+
 
 ### 2. Logical structure design
 According to the E-R diagram, the following relationship modes can be converted:
@@ -92,8 +95,13 @@ This table records provicial first-calss and second-class college admission leve
 <br/>
 
 ## Function test plan and report
+### 1. Test strategy
+The testing technology used in this system is black box testing (functional testing), and the design method of test cases is the equivalent class division method.
+
+### 2. Test cases
 
 
+### 3. Test report
 
 <br/>
 
